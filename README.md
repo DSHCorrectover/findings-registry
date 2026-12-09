@@ -1,5 +1,7 @@
 # Correctover Findings Registry — Agent Reliability Findings, Numbered
 
+> 🎯 **[Battlefield record](https://correctover-api.pages.dev/battlefield)** — independent, reproducible verification results against upstream projects. Every claim carries its evidence anchor; replay everything, trust nothing.
+
 Independent findings across AI agent architectures. Each finding gets a stable ID (`CF-YYYY-NNNN`) and a public paper trail. Scope is deliberately **cross-architecture**: tool-permission trust granularity, cryptographic verification behavior, client key management, session/identity binding — not limited to any single protocol.
 
 Findings are responsibly disclosed upstream first. Links below point to the public upstream records.
