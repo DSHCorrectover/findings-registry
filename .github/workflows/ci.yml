@@ -1,0 +1,17 @@
+name: registry-lint
+on: [push, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: README structure assertion
+        run: set -euo pipefail
+          test -s README.md
+          grep -q '^# Correctover Findings Registry' README.md
+          grep -q '^## 2026' README.md
+          grep -q '^### Assertion-grade' README.md
+          grep -q '^## Family patterns' README.md
+          grep -q '^## Method' README.md
